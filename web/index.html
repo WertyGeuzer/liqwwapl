@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LIQWWAPL</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>LIQWWAPL</h1>
+    <p>Выбери свой напиток</p>
+</header>
+
+<main>
+
+    <h2>Выбери бренд</h2>
+    <div id="brands"></div>
+
+    <h2>Выбери вкус</h2>
+    <div id="flavors"></div>
+
+    <h2>Количество</h2>
+
+    <div class="counter">
+        <button onclick="change(-1)">−</button>
+        <span id="quantity">1</span>
+        <button onclick="change(1)">+</button>
+    </div>
+
+    <h2 id="price">0 zł</h2>
+
+    <button class="add" onclick="addToCart()">
+        Добавить в корзину
+    </button>
+
+    <h2>Корзина</h2>
+    <div id="cart"></div>
+
+    <h2 id="total">Итого: 0 zł</h2>
+
+    <button class="checkout" onclick="checkout()">
+        Оформить заказ
+    </button>
+
+</main>
+
+<script src="app.js"></script>
+
+</body>
+</html>
