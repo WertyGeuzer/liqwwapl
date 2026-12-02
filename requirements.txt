@@ -1,0 +1,6 @@
+aiogram==3.15.0
+aiosqlite
+fastapi
+uvicorn
+python-dotenv
+python-multipart
