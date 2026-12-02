@@ -10,3 +10,4 @@ ADMIN_ID = int(os.getenv("ADMIN_ID", "0"))
 SELLER_USERNAME = "liqwwapl"
 
 APP_URL = os.getenv("APP_URL", "")
+ADMIN_KEY = os.getenv("ADMIN_KEY", "")
